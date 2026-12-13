@@ -1,5 +1,4 @@
 - 👋 Hi, I’m Maharshi
-- 👀 I’m interested in backend
 - 🌱 I’m currently learning python
 - 💞️ I’m looking to collaborate on backend
 - 😄 Pronouns: He/Him
